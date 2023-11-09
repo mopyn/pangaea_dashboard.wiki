@@ -1,1 +1,0 @@
-A use case is a concrete example for an application outside the scientific community (e.g. installation of measuring system on a specific ship of opportunity)
