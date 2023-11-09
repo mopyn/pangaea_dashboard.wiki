@@ -1,0 +1,1 @@
+A business case is a concrete example where an application is / will be developed towards commercial valorization and/or upscaling (e.g. Start-up offering sensor calibration or servicing of samplers, i.e. there is a clear value proposition to defined customers) 
